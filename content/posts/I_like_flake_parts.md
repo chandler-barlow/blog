@@ -5,14 +5,14 @@ draft: false
 ---
 
 I have been using flake parts for almost all of my projects recently. 
-For those of you un-initiated, flake-parts provides a module system for flakes.
+For those of you uninitiated, flake-parts provides a module system for flakes.
 This ends up being a lot more nifty than you would assume on first blush, or well
 it's more useful than I had assumed.  
 
-# For haskell projects
+# For Haskell projects
 
-Flake parts really simplifies all of the boiler plate involved with setting up new
-haskell projects in the nix ecosystem. Traditionally starting a new haskell project
+Flake parts really simplifies all the boiler plate involved with setting up new
+Haskell projects in the nix ecosystem. Traditionally starting a new Haskell project
 involved hand cranking a bunch of flake boiler plate and then hand wiring a package
 definition.  
 
@@ -99,4 +99,4 @@ This post wasn't really meant to be much of a tutorial, I just really like how s
 makes working with flakes. The only downside I have noticed is that it can be a bit odd when 
 trying to do anything out of the scope provided by the module writer. This is kind of par for the
 course though when dealing with anything that simplifies/abstracts boilerplate. I find it an acceptable
-trade off but ymmv.
+trade off but your mileage may vary.

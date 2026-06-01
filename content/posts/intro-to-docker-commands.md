@@ -18,7 +18,7 @@ But if you would like to get started with Docker there are a few console command
 
 ## Containers
 
-Containers are what make Docker so useful. You will need to know how to manage containers at each step of their lifecycle.
+Containers are what make Docker so useful. You will need to know how to manage containers at each step of their life-cycle.
 
 Before you can do anything with a container, it has to be built from an image.
 
@@ -40,7 +40,7 @@ For all of these next commands you need to include the container’s Id, or at-l
 $ docker container <command>
 ```
 
-- run runs a container. Add -d if you want to run the container in the background (detached mode). When running a container you must specify the ports and image to use. For example
+- `run` runs a container. Add `-d` if you want to run the container in the background (detached mode). When running a container you must specify the ports and image to use. For example
 
 ```bash
 $ docker run -p 3306:3306 mysql -d
@@ -62,7 +62,7 @@ The `f` flag forces the container to be removed, even if it’s currently runnin
 $ docker rm $(docker ps -aq) -f
 ```
 
-This removes every container even if it’s running or stopped. docker rm should look familiar because it’s the command for removing a container, the only difference here is the `$(docker ps -aq)` . This small difference makes a large change though.
+This removes every container even if it’s running or stopped. Docker rm should look familiar because it’s the command for removing a container, the only difference here is the `$(docker ps -aq)` . This small difference makes a large change though.
 
 `$(docker ps -aq)` returns the Id of every container.
 
@@ -70,7 +70,7 @@ By having this function as the argument to `docker rm` you’re telling docker t
 
 ## Docker Compose
 
-Containers are great, but it can be annoying to write multiple Dockerfiles then run multiple commands to get everything running. Luckily, docker-compose files make it possible to start and stop multiple containers in tandem.
+Containers are great, but it can be annoying to write multiple Dockerfile's then run multiple commands to get everything running. Luckily, docker-compose files make it possible to start and stop multiple containers in tandem.
 
 ```bash
 $ docker-compose <command>
